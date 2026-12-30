@@ -1,0 +1,3 @@
+"rider_type","trips","trip_share_pct","mean_minutes","median_minutes","under_1_min","at_least_24_hr","flagged_pct","unflagged_trips","unflagged_mean_minutes","unflagged_median_minutes","count_check"
+"casual",2268004,35.52,19.93,10.67,72623,4004,3.38,2191377,17.87,11.01,"PASS"
+"member",4118017,64.48,12.18,8.47,86409,1039,2.12,4030569,12.05,8.65,"PASS"

@@ -1,0 +1,11 @@
+-- Create one measure under FactTrips. Format as Percentage with two decimal places.
+Weekend Change % =
+VAR WeekdayAvg =
+    CALCULATE ( [Average Daily Trips], DimDate[DayType] = "Weekday" )
+VAR WeekendAvg =
+    CALCULATE ( [Average Daily Trips], DimDate[DayType] = "Weekend" )
+RETURN
+    IF (
+        NOT ISBLANK ( WeekendAvg ),
+        DIVIDE ( WeekendAvg - WeekdayAvg, WeekdayAvg )
+    )
